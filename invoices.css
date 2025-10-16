@@ -1,0 +1,258 @@
+/* <!--
+AI Declaration:
+I used ChatGPT only to clarify CSS semantic tags.  
+No code was directly copied without modification.
+
+Reflection:
+[I understand to clarified semantic CSS and responsive layout. 
+I used the guidance to improve structure and Flexbox layout on my own. ]
+--> */
+/*  || --- Layout of Invoice --- */
+.invoice-app {
+  max-width: 420px;
+  margin: auto;
+  background-color: var(--bg);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.invoice__header {
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--bg);
+}
+.invoice__header__button {
+  font-size: 1.5rem;
+  background-color: var(--bg);
+  border-style: none;
+}
+
+.invoice__header__text {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.invoice__button {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+
+.invoice__search__filter {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background-color: #f1f1f1;
+}
+
+.search {
+  display: none; /* hidden by default for mobile */
+}
+
+.filter__button {
+  padding: 0.4rem 0.8rem;
+  border: none;
+  background-color: var(--bg);
+  border-radius: 20px;
+  font-size: 0.7rem;
+  cursor: pointer;
+}
+
+.filter__button--active {
+  background-color: #007bff;
+  color: white;
+}
+
+.invoice-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.invoice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  border-bottom: 1px solid #eee;
+}
+
+.invoice__table__header {
+  display: none; /* hidden by default for mobile */
+}
+
+.invoice__info {
+  flex: 1;
+  margin: 0 1rem;
+}
+
+.invoice__date {
+  font-size: 0.75rem;
+  color: gray;
+}
+
+.invoice__company {
+  font-weight: bold;
+}
+
+.invoice__id {
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.invoice__amount {
+  text-align: right;
+}
+
+.invoice__value {
+  font-weight: bold;
+}
+
+.invoice__status {
+  font-size: 0.8rem;
+}
+
+.invoice__status--pending {
+  color: #d39e00;
+}
+
+.invoice__status--due {
+  color: #007bff;
+}
+
+.invoice__status--overdue {
+  color: #dc3545;
+}
+
+.invoice__status--paid {
+  color: #28a745;
+}
+
+.navigation {
+  display: none; /* hidden by default for mobile */
+}
+
+/* || --- Desktop View --- || */
+@media screen and (min-width: 768px) {
+  .navigation {
+    display: flex;
+  }
+
+  .main {
+    max-width: 100%;
+    width: 100%;
+
+  }
+
+  .main__invoice {
+    max-width: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+  }
+
+  .invoice-app {
+    max-width: 100%;
+    width: 100%;
+    direction: flex;
+    flex-direction: column;
+  }
+
+  .invoice__table {
+    width: 100%;
+  }
+
+  .search {
+    display: flex;
+  }
+
+  .search form {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .search input {
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+  }
+
+  .invoice__search__filter {
+    justify-content: space-between;
+    padding: 1rem;
+  }
+
+  .invoice__header {
+    border-bottom: 1px solid #eee;
+  }
+
+  .invoice__table__header {
+    display: flex;
+    font-weight: bold;
+    border-bottom: none;
+    margin-bottom: 0;
+    font-size: 1rem;
+    color: white;
+    background-color: #0a0b5b;
+
+  }
+
+  .invoice {
+    display: flex;
+    padding: 0.75rem 1rem;
+    align-items: center;
+  }
+
+  .invoice__info {
+    display: flex;
+    flex: 1.6;
+    flex-direction: row-reverse;
+
+  }
+
+  .invoice__id {
+    display: flex;
+    flex: 1;
+
+  }
+
+  .invoice__company {
+    display: flex;
+    flex: 1.6;
+    padding-left: 3rem;
+  }
+
+  .invoice__date {
+    display: flex;
+    justify-content: end;
+    padding-right: 6rem;
+  }
+
+  .invoice__amount {
+    display: flex;
+    flex: 1;
+
+  }
+
+  .invoice__value {
+    display: flex;
+  }
+
+  .invoice__status {
+    flex: 1;
+    display: flex;
+    justify-content: end;
+
+  }
+}
+
+
+
